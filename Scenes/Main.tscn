@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://daf41mo4sse1"]
+
+[ext_resource type="PackedScene" uid="uid://60hestcfvd8l" path="res://Scenes/Players/player.tscn" id="1_r150o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8qn36"]
+size = Vector2(4571, 768)
+
+[node name="Node2D" type="Node2D" unique_id=362586247]
+position = Vector2(-111, -831)
+metadata/_edit_horizontal_guides_ = [-463.0]
+
+[node name="play" parent="." unique_id=1917423504 instance=ExtResource("1_r150o")]
+position = Vector2(14, 42)
+
+[node name="ground" type="StaticBody2D" parent="." unique_id=289674417]
+position = Vector2(20, 28)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ground" unique_id=1964904693]
+position = Vector2(-4, 764)
+shape = SubResource("RectangleShape2D_8qn36")
+debug_color = Color(1.973361e-06, 0.64012784, 0.3591873, 0.41960785)
+
+[node name="Polygon2D" type="Polygon2D" parent="ground" unique_id=1021285256]
+position = Vector2(-950, -177)
+color = Color(0, 0.2901961, 0, 1)
+offset = Vector2(2000, 0)
