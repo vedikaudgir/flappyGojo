@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://rv1tgbrkem4i"]
+
+[ext_resource type="Script" uid="uid://dnxuklriqrgnn" path="res://Scenes/Pillars/pillar.gd" id="1_v5yp2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v7kub"]
+size = Vector2(119, 489.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjqgx"]
+size = Vector2(114, 399)
+
+[node name="Pillar" type="AnimatableBody2D" unique_id=314379660]
+script = ExtResource("1_v5yp2")
+
+[node name="TopCollision" type="CollisionShape2D" parent="." unique_id=1878645884]
+position = Vector2(368, 239)
+shape = SubResource("RectangleShape2D_v7kub")
+
+[node name="BottomCollision" type="CollisionShape2D" parent="." unique_id=1260603249]
+position = Vector2(367, 819)
+shape = SubResource("RectangleShape2D_bjqgx")
+
+[node name="TopPillar" type="Polygon2D" parent="." unique_id=1960107676]
+position = Vector2(-3, 28)
+polygon = PackedVector2Array(304, -7, 306, 479, 424, 481, 429, -7)
+
+[node name="BottomPillar" type="Polygon2D" parent="." unique_id=307834632]
+polygon = PackedVector2Array(304, 623, 427, 623, 427, 1023, 309, 1019)
