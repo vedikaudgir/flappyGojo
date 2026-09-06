@@ -19,9 +19,8 @@ shape = SubResource("RectangleShape2D_v7kub")
 position = Vector2(367, 819)
 shape = SubResource("RectangleShape2D_bjqgx")
 
-[node name="TopPillar" type="Polygon2D" parent="." unique_id=1960107676]
-position = Vector2(-3, 28)
-polygon = PackedVector2Array(304, -7, 306, 479, 424, 481, 429, -7)
+[node name="TopEnemy" type="Sprite2D" parent="." unique_id=407778236]
+position = Vector2(386, 814.99994)
+scale = Vector2(0.36747572, 0.3561613)
 
-[node name="BottomPillar" type="Polygon2D" parent="." unique_id=307834632]
-polygon = PackedVector2Array(304, 623, 427, 623, 427, 1023, 309, 1019)
+[node name="BottomEnemy" type="Sprite2D" parent="." unique_id=1530977444]

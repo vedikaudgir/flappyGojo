@@ -1,13 +1,23 @@
 [gd_scene format=3 uid="uid://60hestcfvd8l"]
 
 [ext_resource type="Script" uid="uid://wg6y4mvpctwu" path="res://Scenes/Players/player.gd" id="1_5h38p"]
-[ext_resource type="Texture2D" uid="uid://ctnykgsh208ic" path="res://icon.svg" id="2_37lpg"]
+[ext_resource type="Texture2D" uid="uid://bahf3skjqhxbn" path="res://Assets/gojobaby.png" id="2_37lpg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjqgx"]
+size = Vector2(102, 95)
 
 [node name="play" type="CharacterBody2D" unique_id=1917423504]
 script = ExtResource("1_5h38p")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=623360089]
-position = Vector2(-2, -5)
+position = Vector2(103.125, 227.125)
+scale = Vector2(0.2575949, 0.22785546)
 texture = ExtResource("2_37lpg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=446311182]
+
+[node name="HitDetector" type="Area2D" parent="." unique_id=375971556]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitDetector" unique_id=1420681651]
+position = Vector2(103, 227)
+shape = SubResource("RectangleShape2D_bjqgx")

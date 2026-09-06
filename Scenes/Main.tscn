@@ -2,31 +2,27 @@
 
 [ext_resource type="Script" uid="uid://cv75jvflytse4" path="res://Scenes/main.gd" id="1_idj7w"]
 [ext_resource type="PackedScene" uid="uid://60hestcfvd8l" path="res://Scenes/Players/player.tscn" id="1_r150o"]
-[ext_resource type="PackedScene" uid="uid://rv1tgbrkem4i" path="res://Scenes/Pillars/Pillar.tscn" id="3_kln2b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8qn36"]
 size = Vector2(1286, 115)
 
 [node name="Node2D" type="Node2D" unique_id=362586247]
-position = Vector2(15, -869)
+position = Vector2(0, 19)
 script = ExtResource("1_idj7w")
 metadata/_edit_horizontal_guides_ = [-463.0]
 
 [node name="play" parent="." unique_id=1917423504 instance=ExtResource("1_r150o")]
-position = Vector2(85, 1306)
+position = Vector2(-37, 95)
 
 [node name="ground" type="StaticBody2D" parent="." unique_id=289674417]
 position = Vector2(288, 746)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ground" unique_id=1964904693]
-position = Vector2(64, 1084)
+position = Vector2(27, 167)
 shape = SubResource("RectangleShape2D_8qn36")
 debug_color = Color(1.973361e-06, 0.64012784, 0.3591873, 0.41960785)
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=2042163781]
-position = Vector2(-298, 1415)
+position = Vector2(-322, 504)
 color = Color(6.016344e-08, 0.22183836, 9.62615e-08, 1)
 polygon = PackedVector2Array(-7.288, 350, 1298.712, 350, 1301.712, 469, 915, 467, -4.288, 466)
-
-[node name="Pillar" parent="." unique_id=314379660 instance=ExtResource("3_kln2b")]
-position = Vector2(-16, 858)
